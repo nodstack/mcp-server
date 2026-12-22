@@ -3,8 +3,8 @@ import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js"
 import { randomUUID } from "node:crypto";
 import { connect } from "node:net";
 import { z } from "zod";
-import { ask, run } from "./shared/client.ts";
-import { channel, socketPath } from "./shared/socket.ts";
+import { ask, run } from "@nodstack/sdk-typescript/client";
+import { channel, socketPath } from "@nodstack/sdk-typescript/socket";
 const server = new McpServer({ name: "nodstack", version: "1.0.0" });
 const agent = z
   .string()
